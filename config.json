@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "Roang-zero1/github-create-release-action",
+    "synced_tag": "v3.0.1",
+    "synced_commit": "57eb9bdce7a964e48788b9e78b5ac766cb684803",
+    "archived": false
+  }
+}
